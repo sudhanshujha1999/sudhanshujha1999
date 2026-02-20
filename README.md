@@ -1,16 +1,33 @@
-## Hi there 👋
+[![Portfolio](https://img.shields.io/badge/-Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white&link=https://sudhanshujha.dev)](https://sudhanshujha.dev)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&link=YOUR_LINKEDIN)](https://www.linkedin.com/in/sjha-builds/)
+[![Email](https://img.shields.io/badge/-Email-333333?style=for-the-badge&logo=gmail&logoColor=white&link=mailto:YOUR_EMAIL)](mailto:sudhanshujha.1999@gmail.com)
 
-<!--
-**sudhanshujha1999/sudhanshujha1999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Web3 · Fintech · SaaS · Commerce platforms
+- React · Next.js · TypeScript
+- Architecture · Performance · Security · UX · Product · UI
 
-Here are some ideas to get you started:
+![](https://visitor-badge.laobi.icu/badge?page_id=sudhanshujha1999.sudhanshujha1999)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Favorite tools
+
+<p>
+  <img alt="React" src="https://img.shields.io/badge/-React-20242a?style=flat-square&logo=react&logoColor=61dafb" />
+  <img alt="Next.js" src="https://img.shields.io/badge/-Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="React Query" src="https://img.shields.io/badge/-React%20Query-ff4154?style=flat-square&logo=reactquery&logoColor=white" />
+  <img alt="Zustand" src="https://img.shields.io/badge/-Zustand-111111?style=flat-square&logoColor=white" />
+  <img alt="TailwindCSS" src="https://img.shields.io/badge/-TailwindCSS-05b6d4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img alt="Jest" src="https://img.shields.io/badge/-Jest-C21325?style=flat-square&logo=jest&logoColor=white" />
+  <img alt="Storybook" src="https://img.shields.io/badge/-Storybook-fe4685?style=flat-square&logo=storybook&logoColor=white" />
+  <br/>
+  <img alt="Node.js" src="https://img.shields.io/badge/-Node.js-43853d?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img alt="GraphQL" src="https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img alt="Prisma" src="https://img.shields.io/badge/-Prisma-111111?style=flat-square&logo=prisma&logoColor=white" />
+  <img alt="Zod" src="https://img.shields.io/badge/-Zod-2f68b6?style=flat-square&logoColor=white" />
+  <br/>
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/-Docker-46a2f1?style=flat-square&logo=docker&logoColor=white" />
+  <img alt="Sentry" src="https://img.shields.io/badge/-Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" />
+  <img alt="Datadog" src="https://img.shields.io/badge/-Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" />
+</p>
