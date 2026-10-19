@@ -2,11 +2,6 @@
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&link=https://www.linkedin.com/in/sjha-builds/)](https://www.linkedin.com/in/sjha-builds/)
 [![Email](https://img.shields.io/badge/-Email-333333?style=for-the-badge&logo=gmail&logoColor=white&link=mailto:sudhanshujha.1999@gmail.com)](mailto:sudhanshujha.1999@gmail.com)
 
-Senior Full Stack Engineer. I build products from idea to production and make engineering calls based on what the business needs.
-
-- Founding Product Engineer at Lumo, a creator-marketing SaaS for TikTok Shop sellers. Took it from zero to a paid product, including its AI layer.
-- Before that, led frontend architecture for payment flows at Mesh ($10B+ a month) and supplier platforms at Wayfair (20,000+ suppliers)
-
 ### Favorite tools
 
 <p>
